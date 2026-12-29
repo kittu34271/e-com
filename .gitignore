@@ -1,0 +1,15 @@
+backend/target/
+*.class
+*.jar
+*.war
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+!.env.example
+application-local.properties
+.DS_Store
+Thumbs.db
+*.log
+logs/
