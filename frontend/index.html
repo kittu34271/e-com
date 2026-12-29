@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase | Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">ShopEase</a>
+    <nav aria-label="Main navigation">
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+    </nav>
+    <button id="cart-toggle" class="cart-button" type="button">Cart (<span id="cart-count">0</span>)</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">EVERYDAY FINDS, MADE EASY</p>
+        <h1>Find something<br>you’ll love.</h1>
+        <p>Explore useful products at prices you'll enjoy.</p>
+        <a class="primary-link" href="#products">Shop now</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">🛍️</div>
+    </section>
+
+    <section id="products" class="products-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">OUR COLLECTION</p><h2>Popular products</h2></div>
+        <p id="product-status" role="status">Loading products...</p>
+      </div>
+      <div class="toolbar">
+        <input id="search-input" type="search" placeholder="Search products..." aria-label="Search products">
+        <select id="category-filter" aria-label="Filter by category">
+          <option value="all">All categories</option>
+        </select>
+        <select id="sort-select" aria-label="Sort products">
+          <option value="default">Recommended</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="name">Name: A to Z</option>
+        </select>
+      </div>
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+
+    <section id="about" class="about-section">
+      <h2>Shopping made simple</h2>
+      <p>ShopEase is a sample e-commerce application built with Java, Spring Boot, MySQL and web technologies.</p>
+    </section>
+  </main>
+
+  <aside id="cart-panel" class="cart-panel" aria-label="Shopping cart" hidden>
+    <div class="cart-heading"><h2>Your cart</h2><button id="cart-close" type="button" aria-label="Close cart">✕</button></div>
+    <div id="cart-items"></div>
+    <div class="cart-footer"><strong>Total: <span id="cart-total">₹0.00</span></strong><button id="checkout-button" class="primary-button" type="button">Checkout</button></div>
+  </aside>
+  <footer><p>© <span id="year"></span> ShopEase. Demo shopping website.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
