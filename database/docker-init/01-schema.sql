@@ -1,0 +1,16 @@
+CREATE DATABASE IF NOT EXISTS shopease
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+USE shopease;
+
+CREATE TABLE IF NOT EXISTS products (
+  id BIGINT NOT NULL AUTO_INCREMENT,
+  name VARCHAR(150) NOT NULL,
+  description VARCHAR(1000),
+  price DECIMAL(12,2) NOT NULL,
+  category VARCHAR(80) NOT NULL,
+  image_url VARCHAR(1000),
+  stock INT NOT NULL DEFAULT 0,
+  PRIMARY KEY (id)
+);
