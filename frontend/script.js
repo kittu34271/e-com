@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:8080/api/products";
+const API_URL = window.location.protocol === "file:"\n  ? "http://localhost:8080/api/products"\n  : "/api/products";
 const productGrid = document.getElementById("product-grid");
 const statusText = document.getElementById("product-status");
 const searchInput = document.getElementById("search-input");
