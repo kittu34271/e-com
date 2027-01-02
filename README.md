@@ -136,6 +136,43 @@ http://localhost:8080/api/products
 
 Make sure the backend and MySQL database are running so products can load.
 
+## Run with Docker Compose
+
+Docker Compose runs the frontend, Spring Boot API, and MySQL database together.
+
+### Prerequisite
+
+Install and start Docker Desktop (or Docker Engine with the Docker Compose plugin).
+
+### Start the application
+
+From the repository root, run:
+
+```bash
+docker compose up --build
+```
+
+Open the application at:
+
+- Frontend: http://localhost:8081
+- Product API: http://localhost:8081/api/products
+
+The MySQL container initializes the database from `database/docker-init/` the first time its data volume is created.
+
+### Stop the application
+
+```bash
+docker compose down
+```
+
+To remove the containers and the database volume (this deletes the local database data):
+
+```bash
+docker compose down -v
+```
+
+The example credentials are intended only for local learning. Change them before using this setup outside your own machine, and never commit real secrets.
+
 ## REST API
 
 Base URL: `http://localhost:8080/api/products`
